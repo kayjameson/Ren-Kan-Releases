@@ -22,6 +22,13 @@ Ren'Kan is free on desktop.
   **More info**, then **Run anyway**.
 - **macOS:** unzip, drag Ren'Kan into Applications and open it. The app is signed and notarized by Apple.
 
+## Report a bug
+
+In Ren'Kan, choose **Settings > About > Report a bug**. It opens a
+[bug report](https://github.com/kayjameson/Ren-Kan-Releases/issues/new?template=bug_report.yml) here with your version
+and system filled in. **Export diagnostics** on the same screen saves a zip you can drag into the report: it has
+Ren'Kan's logs with your user name and anything that looks like a password removed, and no games or saves.
+
 ## About this repository
 
 This repository only hosts Ren'Kan's release files. Ren'Kan's source code is not public.

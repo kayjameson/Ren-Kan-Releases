@@ -1,0 +1,78 @@
+name: Report a bug
+description: Something in Ren'Kan doesn't work the way it should.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Ren'Kan's **Settings > About > Report a bug** opens this page
+        with your version and system already filled in.
+
+        This page is public. Don't paste passwords, sign-in links or anything else private.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      description: The steps that lead to the bug, as far as you know them.
+      placeholder: |
+        1. Open the library
+        2. Drag a game's zip onto the window
+        3. ...
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Ren'Kan version
+      description: Settings > About shows it.
+      placeholder: "0.2.0"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Computer
+      description: Operating system and version.
+      placeholder: "Windows 11 / macOS 15 on Apple silicon / ..."
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game (if the bug is about one game)
+      description: The game's name and version. Please don't attach the game itself.
+    validations:
+      required: false
+  - type: input
+    id: cloud
+    attributes:
+      label: Cloud provider (if the bug is about syncing)
+      placeholder: "Proton Drive, Google Drive, Dropbox, OneDrive, MEGA, iCloud, none"
+    validations:
+      required: false
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: |
+        In Ren'Kan, choose **Settings > About > Export diagnostics**, then drag the saved zip into this box.
+        It holds Ren'Kan's and your system's versions and recent logs, with your user name and anything that looks
+        like a password removed. It contains no games or saves.
+      placeholder: Drag the diagnostics zip here.
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots (optional)
+      description: Drag images here if they help show the problem.
+    validations:
+      required: false
