@@ -27,7 +27,8 @@ Ren'Kan is free on desktop.
 In Ren'Kan, choose **Settings > About > Report a bug**. It opens a
 [bug report](https://github.com/kayjameson/Ren-Kan-Releases/issues/new?template=bug_report.yml) here with your version
 and system filled in. **Export diagnostics** on the same screen saves a zip you can drag into the report: it has
-Ren'Kan's logs with your user name and anything that looks like a password removed, and no games or saves.
+Ren'Kan's logs with your user name, email addresses and anything that looks like a password removed. The logs can
+name your games, but hold no game files or saves.
 
 ## About this repository
 
