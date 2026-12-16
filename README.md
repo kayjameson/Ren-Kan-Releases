@@ -16,16 +16,11 @@ Get the newest version from [Releases](https://github.com/kayjameson/Ren-Kan-Rel
 After the first install, Ren'Kan updates itself from this page (Settings > About), never while a game is running.
 Ren'Kan is free on desktop.
 
-## These builds are not signed yet
+## Opening it the first time
 
-Windows code signing and Apple notarization are not set up yet, so your computer will warn you the first time:
-
-- **Windows:** SmartScreen says "Windows protected your PC". Choose **More info**, then **Run anyway**.
-- **macOS:** unzip, drag Ren'Kan into Applications, then run this once in Terminal before opening it:
-
-  ```
-  xattr -dr com.apple.quarantine "/Applications/Ren'Kan.app"
-  ```
+- **Windows:** the installer is not signed yet, so SmartScreen says "Windows protected your PC". Choose
+  **More info**, then **Run anyway**.
+- **macOS:** unzip, drag Ren'Kan into Applications and open it. The app is signed and notarized by Apple.
 
 ## About this repository
 
