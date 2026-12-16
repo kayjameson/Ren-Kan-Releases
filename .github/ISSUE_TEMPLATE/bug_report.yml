@@ -64,8 +64,8 @@ body:
       label: Diagnostics
       description: |
         In Ren'Kan, choose **Settings > About > Export diagnostics**, then drag the saved zip into this box.
-        It holds Ren'Kan's and your system's versions and recent logs, with your user name and anything that looks
-        like a password removed. It contains no games or saves.
+        It holds Ren'Kan's and your system's versions and recent logs, with your user name, email addresses and
+        anything that looks like a password removed. The logs can name your games, but hold no game files or saves.
       placeholder: Drag the diagnostics zip here.
     validations:
       required: false
