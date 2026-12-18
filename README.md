@@ -12,9 +12,13 @@ Get the newest version from [Releases](https://github.com/kayjameson/Ren-Kan-Rel
 - **Windows (64-bit):** `RenKan-<version>-windows-x64.msi`
 - **Mac with Apple silicon (M1 and later):** `RenKan-<version>-macos-arm64.dmg`
 - **Intel Mac:** `RenKan-<version>-macos-x64.dmg`
-- **Ubuntu 24.04 and later (64-bit):** `RenKan-<version>-linux-x64.deb`
-- **Ubuntu without installing:** `RenKan-<version>-linux-x64.tar.gz`; unpack it and run `RenKan/bin/RenKan`. Other Linux systems, Debian included, aren't supported yet.
 - The Mac apps also come as `.zip` files (`RenKan-<version>-macos-arm64.zip`, `RenKan-<version>-macos-x64.zip`); Ren'Kan updates itself from those.
+
+Linux can be a version ahead of Windows and Mac. Take the newest release with Linux files from
+[all releases](https://github.com/kayjameson/Ren-Kan-Releases/releases):
+
+- **Ubuntu 24.04, Debian 13 and later (64-bit):** `RenKan-<version>-linux-x64.deb`
+- **Other Linux, such as Fedora and Arch (64-bit):** `RenKan-<version>-linux-x64.tar.gz`; unpack it and run `RenKan/bin/RenKan`.
 
 After the first install, Ren'Kan updates itself from this page (Settings > About), never while a game is running.
 On Linux it tells you about a new version, and you install it yourself.
